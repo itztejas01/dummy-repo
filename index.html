@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Your Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">
+        <img
+          src="images/theleadershipthread-full-white 1.png"
+          alt="The Leadership Thread"
+        />
+      </div>
+      <div class="header-right">
+        <div class="user">
+          <div class="user-menu">
+            <img class="avatar" src="images/Avatar.png" alt="User avatar" />
+            <span class="user-name">Dr. John Doe</span>
+            <img class="chevron" src="images/chevron-down-black.png" alt="" />
+          </div>
+        </div>
+        <div class="brand-secondary">
+          <img src="images/moonshot-logo-wide 1.png" alt="Secondary brand" />
+        </div>
+        <button class="menu-button" aria-label="Open menu">
+          <img src="images/menu.png" alt="" />
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="form-card">
+        <h1 class="form-title">Create Your Profile</h1>
+        <form class="profile-form">
+          <div class="field-grid">
+            <div class="section-title span-2">
+              <span>Your Name</span>
+              <div class="field row-2">
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  placeholder="First name"
+                />
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  placeholder="Last name"
+                />
+              </div>
+            </div>
+
+            <div class="section-title span-2">
+              <span>Contact Details</span>
+              <div class="field row-2">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email"
+                />
+                <input
+                  type="tel"
+                  id="mobile"
+                  name="mobile"
+                  placeholder="Mobile No"
+                />
+              </div>
+            </div>
+
+            <div class="section-title span-2">
+              <span>Select Primary Role:</span>
+              <div class="field row-2">
+                <div>
+                  <label for="role" class="label-select">Role</label>
+                  <select id="role" name="role">
+                    <option value="" disabled selected>
+                      Specialist (Partner)
+                    </option>
+                    <optgroup label="Specialist">
+                      <option value="Owner">Owner</option>
+                      <option value="Partner">Partner</option>
+                      <option value="Associate">Associate</option>
+                    </optgroup>
+                    <optgroup label="Others">
+                      <option value="Hygienist">Hygienist</option>
+                      <option value="Practise Success Director">
+                        Practise Success Director
+                      </option>
+                      <option value="Strategic Growth Partner">
+                        Strategic Growth Partner
+                      </option>
+                      <option value="Treatment Consultant">
+                        Treatment Consultant
+                      </option>
+                      <option value="Custom Role">Custom Role</option>
+                    </optgroup>
+                  </select>
+                </div>
+                <div>
+                  <label for="specialty" class="label-select"
+                    >Specialty Type</label
+                  >
+                  <select id="specialty" name="specialty">
+                    <option value="" disabled selected>Select</option>
+                    <option value="Periodontist">Periodontist</option>
+                    <option value="Endodontist">Endodontist</option>
+                    <option value="Oral Surgeon">Oral Surgeon</option>
+                    <option value="Prosthodontist">Prosthodontist</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="field span-2 checkbox">
+              <label for="producer">
+                <input
+                  type="checkbox"
+                  value="Yes"
+                  id="producer"
+                  name="producer"
+                />
+                <span>Is this user a producer?</span>
+              </label>
+            </div>
+            <div class="section-title span-2">
+              <span>Select Location</span>
+              <div class="field row-2">
+                <select id="loc1" name="loc1">
+                  <option value="" disabled selected>Select</option>
+                  <option value="country1">Country 1</option>
+                  <option value="country2">Country 2</option>
+                  <option value="country3">Country 3</option>
+                </select>
+
+                <select id="loc2" name="loc2">
+                  <option value="" disabled selected>Select</option>
+                  <option value="state1">State 1</option>
+                  <option value="state2">State 2</option>
+                  <option value="state3">State 3</option>
+                  <option value="city1">City 1</option>
+                  <option value="city2">City 2</option>
+                  <option value="city3">City 3</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn btn-secondary">Cancel</button>
+            <button type="button" class="btn btn-primary">Submit</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

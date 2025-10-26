@@ -1,0 +1,413 @@
+/* CSS Variables */
+:root {
+    --bg-page: #0F1922;
+    --bg-form: #2B414F;
+    --bg-input: none;
+    --text-heading: #FFFFFF;
+    --text-label: #C6B98B;
+    --text-input: #999999;
+    --btn-primary: #295BFF;
+    --btn-primary-text: #FFFFFF;
+    --radius-form: 8px;
+    --radius-control: 8px;
+    --field-gap: 24px;
+    --section-padding-x: 40px;
+    --section-padding-y: 32px;
+    --input-padding-v: 12px;
+    --input-padding-h: 16px;
+    --control-height: 40px;
+    --margin-top-field: 6px;
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: radial-gradient(ellipse at top, #141E29 0%, #0F1922 100%);
+    color: var(--text-heading);
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+/* Top Header */
+.topbar {
+    background-color: #FFFFFF;
+    padding: 20px var(--section-padding-x);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #E6EDF3;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.topbar .logo img {
+    width: 168.38px;
+    height: 63px;
+    display: block;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.brand-secondary img {
+    height: 32px;
+}
+
+.topbar .user .user-menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.topbar .user .avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.topbar .user .user-name {
+    color: #1A2B34;
+    font-size: 14px;
+}
+
+.topbar .user .chevron {
+    width: 14px;
+    height: 14px;
+    opacity: 0.8;
+}
+
+.menu-button {
+    display: none;
+    background: transparent;
+    border: none;
+    padding: 6px;
+}
+
+.menu-button img {
+    width: 22px;
+    height: 22px;
+}
+
+.topbar h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-heading);
+    flex: 1;
+    text-align: center;
+}
+
+/* Form Container */
+main {
+    padding: var(--section-padding-y) var(--section-padding-x);
+}
+
+.form-card {
+    background: linear-gradient(180deg, #2B414F 0%, #243040 100%);
+    border-radius: var(--radius-form);
+    padding: var(--section-padding-y) var(--section-padding-x);
+    max-width: 900px;
+    margin: 0 auto;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+}
+
+.form-title {
+    color: var(--text-heading);
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+/* Form Grid */
+.field-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.section-title {
+    color: var(--text-label);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.row-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: var(--field-gap);
+}
+
+.field label {
+    color: var(--text-label);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.label-select {
+    color: #FFFFFF !important;
+    margin-bottom: 8px;
+}
+
+select[name="role"],
+select[name="specialty"] {
+    color: #FFFFFF !important;
+    margin-top: var(--margin-top-field);
+}
+
+/* Input and Select Styles */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 100%;
+    height: var(--control-height);
+    padding: var(--input-padding-v) var(--input-padding-h);
+    background-color: var(--bg-input);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-control);
+    color: var(--text-input);
+    font-size: 14px;
+    font-weight: 400;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+input[type="text"]:not(:placeholder-shown),
+input[type="email"]:not(:placeholder-shown),
+input[type="tel"]:not(:placeholder-shown) {
+    color: var(--text-heading);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus {
+    outline: none;
+    border-color: var(--btn-primary);
+    background-color: #243240;
+    box-shadow: 0 0 0 3px rgba(41, 91, 255, 0.1);
+}
+
+input::placeholder {
+    color: var(--text-input);
+}
+
+
+/* Select Dropdown Arrow */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23999999' d='M6 9L1 4h10L6 9z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right var(--input-padding-h) center;
+    padding-right: 40px;
+    color: var(--text-input);
+}
+
+select:hover {
+    color: var(--text-heading);
+}
+
+select option {
+    background-color: var(--bg-form);
+    color: var(--text-heading);
+    padding: 8px;
+}
+
+/* Checkbox Styles */
+.field.checkbox {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 8px;
+}
+
+.field.checkbox label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+    margin: 0;
+}
+
+.field.checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    cursor: pointer;
+    accent-color: var(--btn-primary);
+    border-radius: 4px;
+    /* Remove default styling in Firefox */
+    appearance: none;
+    /* Remove default styling in modern browsers */
+
+    border: 2px solid var(--text-input);
+    /* Set border color */
+    background-color: transparent;
+
+}
+
+input[type="checkbox"]:checked {
+    background-color: var(--btn-primary);
+}
+
+.field.checkbox span {
+    color: var(--text-label);
+    font-size: 14px;
+    font-weight: 500;
+    user-select: none;
+}
+
+/* Button Styles */
+.actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+    justify-content: flex-end;
+}
+
+.btn {
+    padding: var(--input-padding-v) 24px;
+    height: var(--control-height);
+    font-size: 14px;
+    font-weight: 400;
+    font-family: inherit;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--btn-primary);
+    color: var(--btn-primary-text);
+    box-shadow: 0 2px 8px rgba(41, 91, 255, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #1e4dff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(41, 91, 255, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(41, 91, 255, 0.2);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-heading);
+    border: 1px solid var(--text-heading);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-1px);
+}
+
+.btn-secondary:active {
+    transform: translateY(0);
+}
+
+/* Desktop Layout */
+@media (min-width: 1024px) {
+
+    .row-2 {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .field.span-2 {
+        grid-column: 1 / -1;
+    }
+
+    .topbar {
+        grid-template-columns: auto 1fr;
+    }
+
+    main {
+        padding: 48px var(--section-padding-x);
+    }
+
+    .form-card {
+        padding: 40px 48px;
+    }
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+    :root {
+        --section-padding-x: 24px;
+        --section-padding-y: 24px;
+    }
+
+    .topbar {
+        grid-template-columns: 1fr auto;
+        padding: 16px 20px;
+    }
+
+    .brand-secondary {
+        display: none;
+    }
+
+    /* .user {
+        display: none;
+    } */
+    .user .user-name {
+        display: none;
+    }
+
+    .user img.chevron {
+        display: none;
+    }
+
+    .menu-button {
+        display: inline-flex;
+    }
+
+    .topbar h1 {
+        font-size: 20px;
+    }
+
+    main {
+        padding: var(--section-padding-y) var(--section-padding-x);
+    }
+
+    .form-card {
+        padding: var(--section-padding-y) 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .actions .btn {
+        width: 100%;
+    }
+
+    .field.checkbox {
+        padding-top: 4px;
+    }
+}
